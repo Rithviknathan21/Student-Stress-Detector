@@ -1,0 +1,6 @@
+artifacts/
+student_stress_detector_data/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
